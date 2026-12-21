@@ -9,7 +9,7 @@ LeetCode : https://leetcode.com/u/ankitpandey101/
 
 **Total problems in repository: 262**
 
-Sorted by latest Git update first.
+Sorted by latest problem submissions.
 
 | # | Problem | Last Updated | Solution |
 |---|---|---|---|
