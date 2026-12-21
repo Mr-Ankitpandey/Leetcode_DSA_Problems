@@ -63,7 +63,7 @@ lines = [
     "",
     f"**Total problems in repository: {len(problems)}**",
     "",
-    "Sorted by latest Git update first.",
+    "Sorted by latest problem submissions.",
     "",
     "| # | Problem | Last Updated | Solution |",
     "|---|---|---|---|"
